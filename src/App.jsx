@@ -14,15 +14,15 @@ const PythonQuestGame = () => {
     {
       id: 0,
       title: "The Awakening - Your First Spell",
-      story: "Link awakens in the Sacred Grove. To begin your quest, you must learn the ancient spell of 'print' to communicate with the spirits.",
+      story: "You awaken in the Whispering Woods of Pythonia. To begin your quest, you must learn the ancient spell of 'print' to communicate with the spirits.",
       lesson: "In Python, we use print() to display messages. It's like casting a spell to make text appear!",
-      example: "print('Hello, Hyrule!')",
-      challenge: "Use the print() spell to display: 'I am the Hero of Time'",
-      hint: "Type: print('I am the Hero of Time')",
-      solution: "print('I am the Hero of Time')",
+      example: "print('Hello, Pythonia!')",
+      challenge: "Use the print() spell to display: 'I am the Code Seeker'",
+      hint: "Type: print('I am the Code Seeker')",
+      solution: "print('I am the Code Seeker')",
       validator: (code) => {
-        return code.trim() === "print('I am the Hero of Time')" || 
-               code.trim() === 'print("I am the Hero of Time")';
+        return code.trim() === "print('I am the Code Seeker')" || 
+               code.trim() === 'print("I am the Code Seeker")';
       },
       xp: 100
     },
@@ -31,12 +31,12 @@ const PythonQuestGame = () => {
       title: "The Merchant's Scroll - Variables",
       story: "You meet a merchant who teaches you to store magical items in pouches. These pouches are called 'variables'.",
       lesson: "Variables store values. Use = to assign a value to a variable name.",
-      example: "rupees = 50\nprint(rupees)",
-      challenge: "Create a variable called 'sword' and set it to 'Master Sword', then print it.",
-      hint: "sword = 'Master Sword'\nprint(sword)",
-      solution: "sword = 'Master Sword'\nprint(sword)",
+      example: "coins = 50\nprint(coins)",
+      challenge: "Create a variable called 'sword' and set it to 'Moonblade', then print it.",
+      hint: "sword = 'Moonblade'\nprint(sword)",
+      solution: "sword = 'Moonblade'\nprint(sword)",
       validator: (code) => {
-        return code.includes('sword') && code.includes('Master Sword') && code.includes('print');
+        return code.includes('sword') && code.includes('Moonblade') && code.includes('print');
       },
       xp: 150
     },
@@ -46,9 +46,9 @@ const PythonQuestGame = () => {
       story: "In the Temple of Numbers, you must solve ancient puzzles using arithmetic magic.",
       lesson: "Python can do math! Use +, -, *, / for addition, subtraction, multiplication, and division.",
       example: "hearts = 3\nhearts = hearts + 2\nprint(hearts)  # Shows 5",
-      challenge: "You have 20 rupees and find 35 more. Calculate and print your total rupees.",
-      hint: "rupees = 20 + 35\nprint(rupees)",
-      solution: "rupees = 20 + 35\nprint(rupees)",
+      challenge: "You have 20 coins and find 35 more. Calculate and print your total coins.",
+      hint: "coins = 20 + 35\nprint(coins)",
+      solution: "coins = 20 + 35\nprint(coins)",
       validator: (code) => {
         return code.includes('55') || (code.includes('20') && code.includes('35') && code.includes('+'));
       },
@@ -74,11 +74,11 @@ const PythonQuestGame = () => {
       story: "A guardian blocks your path. 'Only those with 3 or more hearts may pass,' he says. You must learn conditional magic.",
       lesson: "if statements let you make decisions in code. Use == to check if values are equal, > for greater than, < for less than.",
       example: "hearts = 5\nif hearts >= 3:\n    print('You may pass')\nelse:\n    print('Not enough hearts')",
-      challenge: "Create a variable 'rupees' with value 100. If rupees is greater than 50, print 'You are wealthy!', otherwise print 'You need more rupees'",
-      hint: "rupees = 100\nif rupees > 50:\n    print('You are wealthy!')\nelse:\n    print('You need more rupees')",
-      solution: "rupees = 100\nif rupees > 50:\n    print('You are wealthy!')\nelse:\n    print('You need more rupees')",
+      challenge: "Create a variable 'coins' with value 100. If coins is greater than 50, print 'You are wealthy!', otherwise print 'You need more coins'",
+      hint: "coins = 100\nif coins > 50:\n    print('You are wealthy!')\nelse:\n    print('You need more coins')",
+      solution: "coins = 100\nif coins > 50:\n    print('You are wealthy!')\nelse:\n    print('You need more coins')",
       validator: (code) => {
-        return code.includes('if') && code.includes('rupees') && code.includes('>') && code.includes('else');
+        return code.includes('if') && code.includes('coins') && code.includes('>') && code.includes('else');
       },
       xp: 250
     },
@@ -102,11 +102,11 @@ const PythonQuestGame = () => {
       story: "You discover a treasure chest containing multiple items. To carry them all, you must learn the art of lists.",
       lesson: "Lists store multiple values in order. Use [ ] to create them and access items by index starting at 0.",
       example: "items = ['sword', 'shield', 'bow']\nprint(items[0])  # Prints 'sword'",
-      challenge: "Create a list called 'inventory' with 'Bow', 'Bomb', and 'Hookshot', then print the entire list.",
-      hint: "inventory = ['Bow', 'Bomb', 'Hookshot']\nprint(inventory)",
-      solution: "inventory = ['Bow', 'Bomb', 'Hookshot']\nprint(inventory)",
+      challenge: "Create a list called 'inventory' with 'Bow', 'Lantern', and 'Rope', then print the entire list.",
+      hint: "inventory = ['Bow', 'Lantern', 'Rope']\nprint(inventory)",
+      solution: "inventory = ['Bow', 'Lantern', 'Rope']\nprint(inventory)",
       validator: (code) => {
-        return code.includes('[') && code.includes(']') && code.includes('Bow') && code.includes('Bomb');
+        return code.includes('[') && code.includes(']') && code.includes('Bow') && code.includes('Lantern');
       },
       xp: 300
     },
@@ -117,8 +117,8 @@ const PythonQuestGame = () => {
       lesson: "for loops iterate over sequences. Use 'for item in list:' to go through each element.",
       example: "items = ['sword', 'shield']\nfor item in items:\n    print('You have:', item)",
       challenge: "Create a list of 3 dungeon names and use a for loop to print each one with 'Exploring: ' before it.",
-      hint: "dungeons = ['Forest Temple', 'Fire Temple', 'Water Temple']\nfor dungeon in dungeons:\n    print('Exploring:', dungeon)",
-      solution: "dungeons = ['Forest Temple', 'Fire Temple', 'Water Temple']\nfor dungeon in dungeons:\n    print('Exploring:', dungeon)",
+      hint: "dungeons = ['Crystal Caves', 'Ember Peak', 'Sunken Library']\nfor dungeon in dungeons:\n    print('Exploring:', dungeon)",
+      solution: "dungeons = ['Crystal Caves', 'Ember Peak', 'Sunken Library']\nfor dungeon in dungeons:\n    print('Exploring:', dungeon)",
       validator: (code) => {
         return code.includes('for') && code.includes('in') && code.includes('[') && code.includes('print');
       },
@@ -127,26 +127,26 @@ const PythonQuestGame = () => {
     {
       id: 8,
       title: "The Master's Function - Defining Functions",
-      story: "The Master Sword is locked away. To unlock it, you must master 'functions' - reusable spells you can call anytime.",
+      story: "The Moonblade is sealed in an ancient stone. To unlock it, you must master 'functions' - reusable spells you can call anytime.",
       lesson: "Functions are reusable blocks of code. Use 'def function_name():' to define them, then call them by name.",
       example: "def greet():\n    print('Hello, hero!')\n\ngreet()  # Calls the function",
-      challenge: "Create a function called 'play_ocarina' that prints 'Playing the Song of Time', then call it.",
-      hint: "def play_ocarina():\n    print('Playing the Song of Time')\n\nplay_ocarina()",
-      solution: "def play_ocarina():\n    print('Playing the Song of Time')\n\nplay_ocarina()",
+      challenge: "Create a function called 'play_flute' that prints 'Playing the Song of Dawn', then call it.",
+      hint: "def play_flute():\n    print('Playing the Song of Dawn')\n\nplay_flute()",
+      solution: "def play_flute():\n    print('Playing the Song of Dawn')\n\nplay_flute()",
       validator: (code) => {
-        return code.includes('def ') && code.includes('play_ocarina') && code.includes('print') && code.includes('play_ocarina()');
+        return code.includes('def ') && code.includes('play_flute') && code.includes('print') && code.includes('play_flute()');
       },
       xp: 400
     },
     {
       id: 9,
-      title: "Ganon's Final Challenge - Functions with Parameters",
-      story: "You face Ganondorf! To defeat him, you must master functions that accept parameters - the ultimate Python power!",
+      title: "The Shadow King's Final Challenge - Functions with Parameters",
+      story: "You face the Shadow King! To defeat him, you must master functions that accept parameters - the ultimate Python power!",
       lesson: "Functions can accept parameters (inputs). Define with 'def func(param):' and pass values when calling.",
-      example: "def attack(enemy, damage):\n    print('Attacking', enemy, 'for', damage, 'damage!')\n\nattack('Ganon', 50)",
+      example: "def attack(enemy, damage):\n    print('Attacking', enemy, 'for', damage, 'damage!')\n\nattack('Stone Golem', 50)",
       challenge: "Create a function 'defeat_boss' that takes a boss name and a weapon, then prints a victory message using both.",
-      hint: "def defeat_boss(boss, weapon):\n    print('Defeated', boss, 'with the', weapon + '!')\n\ndefeat_boss('Ganondorf', 'Master Sword')",
-      solution: "def defeat_boss(boss, weapon):\n    print('Defeated', boss, 'with the', weapon + '!')\n\ndefeat_boss('Ganondorf', 'Master Sword')",
+      hint: "def defeat_boss(boss, weapon):\n    print('Defeated', boss, 'with the', weapon + '!')\n\ndefeat_boss('Shadow King', 'Moonblade')",
+      solution: "def defeat_boss(boss, weapon):\n    print('Defeated', boss, 'with the', weapon + '!')\n\ndefeat_boss('Shadow King', 'Moonblade')",
       validator: (code) => {
         return code.includes('def defeat_boss') && code.includes('(') && code.includes(',') && code.includes('print') && code.includes('defeat_boss(');
       },
@@ -200,7 +200,7 @@ const PythonQuestGame = () => {
           <div className="flex items-center justify-between mb-4">
             <h1 className="text-4xl font-bold text-amber-100 flex items-center gap-3">
               <Sword className="text-yellow-400" size={40} />
-              The Legend of Python
+              Python Quest
             </h1>
             <div className="flex gap-6 items-center">
               <div className="flex items-center gap-2">
@@ -347,7 +347,7 @@ const PythonQuestGame = () => {
                       🎉 CONGRATULATIONS! 🎉
                     </p>
                     <p className="text-lg">
-                      You have completed The Legend of Python!
+                      You have completed Python Quest!
                       <br />
                       You are now a true Python Master!
                     </p>
